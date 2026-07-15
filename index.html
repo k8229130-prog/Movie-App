@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>🎬 Movie App</h1>
+
+        <p class="subtitle">
+            Discover • Search • Enjoy
+        </p>
+
+    </div>
+
+    <div class="search-box">
+
+    <input
+        type="text"
+        id="movieInput"
+        placeholder="Enter movie name..."
+    >
+
+    <button id="searchBtn">
+        Search
+    </button>
+
+    <button id="favoritesBtn">
+        ❤️ Favorites
+    </button>
+<button id="themeBtn">
+    ☀️ Light Mode
+</button>
+</div>
+
+    <div id="movieContainer">
+
+    </div>
+    <div id="pagination" class="pagination">
+    <button id="prevBtn">⬅ Previous</button>
+
+    <span id="pageNumber">Page 1</span>
+
+    <button id="nextBtn">Next ➡</button>
+</div>
+<footer class="footer">
+    Made with ❤️ by Khaled
+</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
